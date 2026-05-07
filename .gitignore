@@ -1,0 +1,43 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment Variables
+.env
+
+# IDE Files
+.vscode/
+.idea/
+
+# Database Files
+*.db
+*.sqlite3
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Pytest Cache
+.pytest_cache/
+
+# Mypy Cache
+.mypy_cache/
+
+# Build Files
+build/
+dist/
+*.egg-info/
+
+# Uvicorn
+uvicorn.log

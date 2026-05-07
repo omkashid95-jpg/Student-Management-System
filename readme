@@ -1,0 +1,50 @@
+#  Student Management System
+
+A simple Student Management System built using:
+
+- FastAPI 
+- SQLAlchemy 
+- Streamlit 
+- SQLite/MySQL Database
+
+This project performs complete CRUD operations:
+
+ Add Student  
+ View Students  
+ Update Student Address  
+ Delete Student  
+
+---
+
+#  Features
+
+- FastAPI Backend API
+- Streamlit Frontend UI
+- Database Integration using SQLAlchemy
+- REST API CRUD Operations
+- Simple and Beginner Friendly Project
+
+---
+
+#  Technologies Used
+
+- Python
+- FastAPI
+- Streamlit
+- SQLAlchemy
+- Requests
+- Uvicorn
+
+---
+
+#  Project Structure
+
+```bash
+project/
+│
+├── main.py
+├── app.py
+├── create_db.py
+├── db.py
+├── requirements.txt
+└── README.md
